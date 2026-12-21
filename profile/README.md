@@ -3,10 +3,21 @@
 Deterministic developer tools, offline static auditors, CI security gates, and one-time-purchase utility packs — built for teams that want local execution, zero warehouse or store credentials, and predictable pricing.
 
 - **Website & Live Catalog:** [redpeaksoftware.com](https://redpeaksoftware.com)
+- **Engineering Benchmarks (DEV.to):** [dev.to/redpeaksoftware](https://dev.to/redpeaksoftware)
 - **Pay-Per-Audit Cloud APIs & MCP Tools:** [apify.com/redpeaksoftware](https://apify.com/redpeaksoftware) (`$0.05–$0.15/audit`)
 - **Paid Offline Tools (Instant Download, Zero Subscriptions):** [redpeaksoftware.itch.io](https://redpeaksoftware.itch.io/) (`$15–$39` one-time)
 - **Install Open-Source Agent Skills:** `npx skills add redpeak-software/skills`
-- **Support & Fixed-Scope Sprints:** `support@redpeaksoftware.com`
+- **Enterprise CI/Security Sprints & Support:** `support@redpeaksoftware.com`
+
+---
+
+## Live 2026 Catalog
+
+| Suite | Live Free & Open-Source Channels (MIT) | Paid / Hosted & Research Channels |
+| :--- | :--- | :--- |
+| **QueryTroll SQL Cost Suite** | [GitHub Action (`querytroll-action`)](https://github.com/redpeak-software/querytroll-action) ([Marketplace](https://github.com/marketplace/actions/querytroll-sql-cost-gate)) · **Go Fast-CLI** ([`querytroll-go` v1.0.0](https://github.com/redpeak-software/querytroll-go/releases/tag/v1.0.0) — **14,054 SQL models/sec**, SARIF 2.1.0) · **ML Cost Predictor** ([`querytroll-ml` v1.0.0](https://github.com/redpeak-software/querytroll-ml) / [PyPI](https://pypi.org/project/querytroll-ml/) — CatBoost P50/P90 + SHAP) · [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=redpeak-software.querytroll-sql-cost-linter) & [Open VSX](https://open-vsx.org/extension/redpeak-software/querytroll-sql-cost-linter) · [PyPI `querytroll==1.0.1`](https://pypi.org/project/querytroll/) · [Official MCP Registry (`io.github.redpeak-software/querytroll-action`)](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.redpeak-software%2Fquerytroll-action/versions/latest) · [Browser Linter](https://querytroll.com/sql-cost-linter) | [Apify SQL Cost Auditor (`$0.05/audit`)](https://apify.com/redpeaksoftware/redpeak-sql-cost-auditor) · [30-Repo dbt Benchmark (DEV.to)](https://dev.to/redpeaksoftware/we-scanned-30-public-dbt-repos-with-an-offline-sql-cost-linter-here-is-what-actually-broke-1oc9) · [FinOps SQL Sprint (`$2,500`)](#fixed-scope-engineering-sprints-direct-b2b-invoice) |
+| **AI & MCP Security Suite (`CanaryCell` + `WeightLock` + `TraceKeel`)** | **WeightLock Go** ([`weightlock-go` v1.0.0](https://github.com/redpeak-software/weightlock-go/releases/tag/v1.0.0) — **604 MB/s** `.safetensors`/`.gguf`/PyTorch pickle RCE & AI-SBOM scanner) + [`weightlock-action`](https://github.com/redpeak-software/weightlock-action) · **CanaryCell** [`canarycell-action`](https://github.com/redpeak-software/canarycell-action) ([Marketplace](https://github.com/marketplace/actions/canarycell-skill-mcp-security-gate)) + [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=redpeak-software.canarycell-mcp-security-linter) + [Open VSX](https://open-vsx.org/extension/redpeak-software/canarycell-mcp-security-linter) + [PyPI](https://pypi.org/project/canarycell/) + [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.redpeak-software%2Fcanarycell-action/versions/latest) · **TraceKeel** [`tracekeel-action`](https://github.com/redpeak-software/tracekeel-action) + [PyPI](https://pypi.org/project/tracekeel/) + [Glama (`B`)](https://glama.ai/mcp/servers/redpeak-software/tracekeel-action) + [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.redpeak-software%2Ftracekeel-action/versions/latest) | [Apify MCP Security Auditor (`$0.10/audit`)](https://apify.com/redpeaksoftware/redpeak-mcp-security-auditor) · [604 MB/s WeightLock Go Launch (DEV.to)](https://dev.to/redpeaksoftware/scanning-multi-gb-safetensors-gguf-pytorch-pickle-models-at-604-mbs-in-pure-go-zero-python-16lc) · [MCP Security Benchmark (DEV.to)](https://dev.to/redpeaksoftware/static-mcp-security-auditing-before-install-real-prompt-injection-exfiltration-fixtures-24i1) · [MCP Security Sprint (`$1,500`)](#fixed-scope-engineering-sprints-direct-b2b-invoice) |
+| **Observability & Ecommerce Tools** | **CardiGauge** [`cardigauge-action`](https://github.com/redpeak-software/cardigauge-action) + [PyPI `cardigauge`](https://pypi.org/project/cardigauge/) + [OTel Browser Checker](https://redpeaksoftware.com/otel-check) · [GroveMargin CSV Bleed Auditor](https://grovemargin.com/csv-bleed-auditor) · [Agent Skills (`SKILL.md`)](https://github.com/redpeak-software/skills) | [CardiGauge Offline Pack (`$29`, itch.io)](https://redpeaksoftware.itch.io/cardigauge-cardinality-guard) · [Apify Ecommerce QA Actors (`$0.10–$0.15/audit`)](https://apify.com/redpeaksoftware) · [9 Offline Tools on itch.io (`$15–$39`)](https://redpeaksoftware.itch.io/) · [Ecommerce QA Guide (DEV.to)](https://dev.to/redpeaksoftware/automating-e-commerce-feed-qa-supplier-price-diffs-variant-gap-checks-before-launch-37p0) · [Enterprise CI/Security Sprints (`support@redpeaksoftware.com`)](#fixed-scope-engineering-sprints-direct-b2b-invoice) |
 
 ---
 
@@ -14,10 +25,10 @@ Deterministic developer tools, offline static auditors, CI security gates, and o
 
 | Need | Start Here | Pricing |
 | :--- | :--- | :--- |
-| **Free local CI / IDE / CLI checks** | GitHub Marketplace Actions, Open VSX extensions, and PyPI CLI/MCP tools below | Free (MIT) |
+| **Free local CI / Go CLI / ML / IDE / MCP checks** | GitHub Marketplace Actions, Go static binaries, VS Code Marketplace & Open VSX extensions, and PyPI CLI/MCP packages | Free (MIT) |
 | **On-demand hosted REST API or remote MCP tool** | [5 Apify Store Actors](https://apify.com/redpeaksoftware) — 1-click Try-It or `mcp.apify.com` | `$0.05–$0.15/audit` |
 | **Offline desktop, CLI, Blender & studio packs** | [9 Instant-Download Tools on itch.io](https://redpeaksoftware.itch.io/) | `$15–$39` one-time |
-| **Done-for-you CI & ops guardrail rollout** | Fixed-scope engineering sprints below (direct B2B invoice) | `$1,250–$2,500` flat |
+| **Done-for-you CI & security guardrail rollout** | Fixed-scope engineering sprints below (direct B2B invoice) | `$1,250–$2,500` flat |
 
 ---
 
@@ -68,39 +79,43 @@ Instant ZIP downloads with 100% local execution at [redpeaksoftware.itch.io](htt
 
 ---
 
-## Free MIT GitHub Marketplace Actions & Open-Source Repos
+## Free MIT GitHub Actions, Go Static Binaries & ML Packages
 
-Run deterministic, offline checks in pull requests with zero external SaaS credentials.
+Run deterministic, offline checks in pull requests or local terminals with zero external SaaS credentials.
 
-| Action / Repo | Focus | Marketplace | Source |
+| Tool / Repo | Focus | Release / Listing | Source |
 | :--- | :--- | :--- | :--- |
-| **QueryTroll SQL Cost Gate** | Snowflake & BigQuery SQL/dbt static cost & silent-correctness checks | [Marketplace](https://github.com/marketplace/actions/querytroll-sql-cost-gate) | [`querytroll-action`](https://github.com/redpeak-software/querytroll-action) |
+| **QueryTroll Go Fast-CLI** | Zero-dependency Go SQL & dbt scanner (**14,054 SQL models/sec**, SARIF 2.1.0) | [`v1.0.0` Binary](https://github.com/redpeak-software/querytroll-go/releases/tag/v1.0.0) | [`querytroll-go`](https://github.com/redpeak-software/querytroll-go) |
+| **QueryTroll ML Predictor** | Offline CatBoost + SQLGlot P50/P90 USD cost predictor + SHAP drivers | [PyPI `querytroll-ml==1.0.0`](https://pypi.org/project/querytroll-ml/) | [`querytroll-ml`](https://github.com/redpeak-software/querytroll-ml) |
+| **WeightLock Go Scanner** | Pure-Go **604 MB/s** `.safetensors`/`.gguf`/PyTorch pickle RCE & AI-SBOM scanner | [`v1.0.0` Binary](https://github.com/redpeak-software/weightlock-go/releases/tag/v1.0.0) | [`weightlock-go`](https://github.com/redpeak-software/weightlock-go) |
+| **QueryTroll SQL Cost Gate** | Snowflake & BigQuery SQL/dbt static cost & silent-correctness Action | [Marketplace](https://github.com/marketplace/actions/querytroll-sql-cost-gate) | [`querytroll-action`](https://github.com/redpeak-software/querytroll-action) |
 | **CanaryCell Skill & MCP Security Gate** | Pre-install static + synthetic canary audit for `SKILL.md` and MCP servers | [Marketplace](https://github.com/marketplace/actions/canarycell-skill-mcp-security-gate) | [`canarycell-action`](https://github.com/redpeak-software/canarycell-action) |
-| **TraceKeel Session Gate** | Local forensic flight recorder and CI gate for AI coding-agent transcripts | [Marketplace](https://github.com/marketplace/actions/tracekeel-session-gate) | [`tracekeel-action`](https://github.com/redpeak-software/tracekeel-action) |
+| **TraceKeel Session Gate** | Local forensic flight recorder and CI gate for AI coding-agent transcripts | [Marketplace](https://github.com/marketplace/actions/tracekeel-session-gate) · [Glama (`B`)](https://glama.ai/mcp/servers/redpeak-software/tracekeel-action) | [`tracekeel-action`](https://github.com/redpeak-software/tracekeel-action) |
 | **WeightLock Model Integrity** | Offline SHA-256 model directory lockfile, airgap audit, and receipts | [Marketplace](https://github.com/marketplace/actions/weightlock-model-integrity) | [`weightlock-action`](https://github.com/redpeak-software/weightlock-action) |
 | **CardiGauge Cardinality Gate** | Offline OpenTelemetry, Prometheus, Datadog, and PromQL cardinality risk gate | CLI + MCP | [`cardigauge-action`](https://github.com/redpeak-software/cardigauge-action) |
 
 ---
 
-## Free IDE Extensions (Open VSX) & Python CLI / Local MCP Packages (PyPI)
+## Free IDE Extensions (VS Code Marketplace & Open VSX) & PyPI / MCP Packages
 
-### Open VSX Editor Extensions (VS Code, Cursor, Windsurf, VSCodium)
+### Editor Extensions (VS Code, Cursor, Windsurf, VSCodium)
 
-- **[QueryTroll SQL Cost Linter](https://open-vsx.org/extension/redpeak-software/querytroll-sql-cost-linter)** — Inline Snowflake, BigQuery & dbt SQL cost squigglies (`100%` local, zero warehouse credentials).
-- **[CanaryCell MCP & Skill Security Linter](https://open-vsx.org/extension/redpeak-software/canarycell-mcp-security-linter)** — Inline prompt-injection, exfiltration & unpinned-launcher diagnostics for `SKILL.md`, `mcp.json`, and `claude_desktop_config.json`.
+- **QueryTroll SQL Cost Linter:** [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=redpeak-software.querytroll-sql-cost-linter) · [Open VSX](https://open-vsx.org/extension/redpeak-software/querytroll-sql-cost-linter) — Inline Snowflake, BigQuery & dbt SQL cost squigglies (`100%` local, zero warehouse credentials).
+- **CanaryCell MCP & Skill Security Linter:** [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=redpeak-software.canarycell-mcp-security-linter) · [Open VSX](https://open-vsx.org/extension/redpeak-software/canarycell-mcp-security-linter) — Inline prompt-injection, exfiltration & unpinned-launcher diagnostics for `SKILL.md`, `mcp.json`, and `claude_desktop_config.json`.
 
-### PyPI CLI + Local stdio MCP Packages
+### PyPI CLI + Local stdio MCP Packages & Official MCP Registry
 
-| Package | Install / Run | Capabilities |
+| Package | Install / Run | Official MCP Registry / Capabilities |
 | :--- | :--- | :--- |
-| [`querytroll`](https://pypi.org/project/querytroll/) | `pip install querytroll` · `uvx querytroll --help` | Snowflake/BigQuery SQL & dbt cost linter CLI + `querytroll-mcp` |
-| [`canarycell`](https://pypi.org/project/canarycell/) | `pip install canarycell` · `uvx canarycell --help` | `SKILL.md` & MCP static + canary scanner CLI + `canarycell-mcp` |
-| [`tracekeel`](https://pypi.org/project/tracekeel/) | `pip install tracekeel` · `uvx tracekeel --help` | Coding-agent session cost/secret/loop flight recorder + `tracekeel-mcp` |
-| [`cardigauge`](https://pypi.org/project/cardigauge/) | `pip install cardigauge` · `uvx cardigauge --help` | OTel/Prometheus/Datadog/PromQL cardinality gate + `cardigauge-mcp` |
+| [`querytroll` (`1.0.1`)](https://pypi.org/project/querytroll/) | `pip install querytroll` · `uvx querytroll --help` | [`io.github.redpeak-software/querytroll-action`](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.redpeak-software%2Fquerytroll-action/versions/latest) · SQL/dbt CLI + `querytroll-mcp` |
+| [`querytroll-ml` (`1.0.0`)](https://pypi.org/project/querytroll-ml/) | `pip install querytroll-ml` | Offline CatBoost + SQLGlot P50/P90 USD predictor + SHAP drivers |
+| [`canarycell` (`1.0.1`)](https://pypi.org/project/canarycell/) | `pip install canarycell` · `uvx canarycell --help` | [`io.github.redpeak-software/canarycell-action`](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.redpeak-software%2Fcanarycell-action/versions/latest) · `SKILL.md` & MCP scanner + `canarycell-mcp` |
+| [`tracekeel` (`1.0.1`)](https://pypi.org/project/tracekeel/) | `pip install tracekeel` · `uvx tracekeel --help` | [`io.github.redpeak-software/tracekeel-action`](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.redpeak-software%2Ftracekeel-action/versions/latest) · [Glama (`B`)](https://glama.ai/mcp/servers/redpeak-software/tracekeel-action) · `tracekeel-mcp` |
+| [`cardigauge` (`1.0.1`)](https://pypi.org/project/cardigauge/) | `pip install cardigauge` · `uvx cardigauge --help` | OTel/Prometheus/Datadog/PromQL cardinality gate + `cardigauge-mcp` |
 
 ---
 
-## Free Zero-Upload Browser Tools, Agent Skills & Public Benchmarks
+## Free Zero-Upload Browser Tools, Agent Skills, Benchmarks & DEV.to Research
 
 - **Agent Skills (`SKILL.md`, MIT):** [`redpeak-software/skills`](https://github.com/redpeak-software/skills) — install across Claude Code, Codex, Cursor, Windsurf, and OpenCode via `npx skills add redpeak-software/skills`
 - **Zero-Upload Browser Linters (`connect-src 'none'`):**
@@ -108,9 +123,11 @@ Run deterministic, offline checks in pull requests with zero external SaaS crede
   - [GroveMargin CSV Bleed Auditor](https://grovemargin.com/csv-bleed-auditor) — Shopify & supplier catalog CSV margin checks in your browser
   - [Red Peak MCP Security Scanner](https://redpeaksoftware.com/mcp-audit) — Inspect MCP client configs locally in your browser
   - [Red Peak OTel Cardinality Checker](https://redpeaksoftware.com/otel-check) — Flag unbounded OpenTelemetry & Prometheus labels locally
-- **Open-Source Benchmarks (MIT):**
-  - [`sql-cost-antipatterns`](https://github.com/redpeak-software/sql-cost-antipatterns) — 10 reproducible Snowflake & BigQuery SQL/dbt cost anti-patterns
-  - [`mcp-security-benchmarks`](https://github.com/redpeak-software/mcp-security-benchmarks) — 55-fixture inert benchmark corpus for MCP security & supply-chain checks
+- **Open-Source Benchmarks (MIT) & Engineering Write-Ups ([DEV.to](https://dev.to/redpeaksoftware)):**
+  - [`sql-cost-antipatterns`](https://github.com/redpeak-software/sql-cost-antipatterns) · [We Scanned 30 Public dbt Repos With an Offline SQL Cost Linter](https://dev.to/redpeaksoftware/we-scanned-30-public-dbt-repos-with-an-offline-sql-cost-linter-here-is-what-actually-broke-1oc9)
+  - [`mcp-security-benchmarks`](https://github.com/redpeak-software/mcp-security-benchmarks) · [Static MCP Security Auditing Before Install: Real Prompt-Injection & Exfiltration Fixtures](https://dev.to/redpeaksoftware/static-mcp-security-auditing-before-install-real-prompt-injection-exfiltration-fixtures-24i1)
+  - [`weightlock-go`](https://github.com/redpeak-software/weightlock-go) · [Scanning Multi-GB Safetensors, GGUF & PyTorch Pickle Models at 604 MB/s in Pure Go](https://dev.to/redpeaksoftware/scanning-multi-gb-safetensors-gguf-pytorch-pickle-models-at-604-mbs-in-pure-go-zero-python-16lc)
+  - [Automating E-Commerce Feed QA, Supplier Price Diffs & Variant Gap Checks Before Launch](https://dev.to/redpeaksoftware/automating-e-commerce-feed-qa-supplier-price-diffs-variant-gap-checks-before-launch-37p0)
 
 ---
 
@@ -131,7 +148,8 @@ Email **`support@redpeaksoftware.com`** with the sprint name and stack overview 
 ## Licensing & Independence
 
 - **Website & Trust Docs:** [redpeaksoftware.com](https://redpeaksoftware.com) · [Product Directory](https://redpeaksoftware.com/products) · [Support](https://redpeaksoftware.com/support)
-- **Open-Source Repositories, Actions, PyPI & Open VSX:** Licensed under the **MIT License** (see each repository's `LICENSE`).
+- **Open-Source Repositories, Actions, Go CLIs, PyPI, VS Code Marketplace & Open VSX:** Licensed under the **MIT License** (see each repository's `LICENSE`).
 - **Blender Add-Ons (`Game Asset Pre-Export QA Suite`, `Collection Catalog Turntable Renderer`):** Licensed under **GNU GPL-3.0-or-later** (`LICENSE` and full Python source included inside each download).
 - **Commercial Offline Tools & Packs:** One-time purchase with license terms bundled inside each archive; no recurring subscription or telemetry required.
-- **Independence:** Red Peak Software LLC is an independent software publisher and is not affiliated with, endorsed by, or sponsored by GitHub, Apify, itch.io, PyPI, Open VSX, Snowflake, Google Cloud, dbt Labs, Shopify, Blender Foundation, OpenTelemetry, CNCF, Prometheus, Datadog, Anthropic, OpenAI, or Cursor.
+- **AS-IS Notice:** All diagnostics, cost predictions, security triage signals, and integrity receipts are provided **AS IS** without warranty of any kind.
+- **Independence:** Red Peak Software LLC is an independent software publisher and is not affiliated with, endorsed by, or sponsored by GitHub, Microsoft (Visual Studio Marketplace), Apify, itch.io, PyPI, Open VSX, Glama, DEV.to, Snowflake, Google Cloud, dbt Labs, Shopify, Blender Foundation, OpenTelemetry, CNCF, Prometheus, Datadog, Anthropic, OpenAI, or Cursor.
